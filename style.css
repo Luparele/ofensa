@@ -1,0 +1,34 @@
+/* Estilo geral e corpo da página */
+body {
+    background-image: radial-gradient(circle at top center, #776e65, #3b4231); /* Degradê radial integrado */
+    background-color: #3b4231; /* Cor de fallback */
+    margin: 0;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container principal para centralizar o conteúdo */
+.container {
+    max-width: 95%; /* Garante que a imagem não ultrapasse a largura da tela */
+    padding: 5px; /* Espaço de 5px de cada lado da foto */
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+/* Estilo da imagem do gorila */
+.gorilla-image {
+    width: 100%; /* A imagem ocupa 100% do espaço do container */
+    height: auto; /* Mantém a proporção da imagem */
+    border-radius: 10px; /* Bordas arredondadas de 10px */
+    display: block; /* Remove o espaço extra abaixo da imagem */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Uma sombra para dar profundidade */
+}
+
+/* Estilo para telas maiores (desktop) - ajuste opcional */
+@media (min-width: 768px) {
+    .container {
+        max-width: 500px; /* Limita a largura da imagem em desktops para não ficar muito grande */
+    }
+}
